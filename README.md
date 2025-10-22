@@ -26,7 +26,3 @@ Pie Chart
 Profit by Region 
 Shows the contribution of each region to overall profit.
 West region generates the highest profit.
-
-Power BI / Excel / Google Sheets for data visualization.
-
-Basic chart formatting: 1 main color + 1 highlight color, minimal clutter, and data labels for key points.
